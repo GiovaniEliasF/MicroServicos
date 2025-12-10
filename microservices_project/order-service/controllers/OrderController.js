@@ -1,0 +1,1 @@
+const express=require("express");const router=express.Router();const OrderService=require("../services/OrderService");const service=new OrderService();router.post("/",async(req,res)=>{try{res.status(201).json(await service.create(req.body));}catch(e){res.status(400).json({error:e.message});}});router.get("/",async(req,res)=>res.json(await service.getAll()));module.exports=router;

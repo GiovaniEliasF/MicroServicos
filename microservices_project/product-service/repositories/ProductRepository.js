@@ -1,0 +1,1 @@
+const db=require("../database/db");class ProductRepository{getAll(){return db.all("SELECT * FROM products");}getById(id){return db.get("SELECT * FROM products WHERE id=?", [id]);}create(d){db.run("INSERT INTO products (name, price) VALUES (?,?)",[d.name,d.price]);return d;}}module.exports=ProductRepository;

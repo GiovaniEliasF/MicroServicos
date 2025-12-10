@@ -1,0 +1,1 @@
+class NormalPriceStrategy{calculate(price){return price;}}module.exports=NormalPriceStrategy;

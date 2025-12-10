@@ -1,0 +1,1 @@
+const express=require("express");const app=express();app.use(express.json());const OrderController=require("./controllers/OrderController");app.use("/orders",OrderController);app.listen(3002,()=>console.log("Order Service running on 3002"));

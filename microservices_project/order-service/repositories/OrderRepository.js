@@ -1,0 +1,1 @@
+const db=require("../database/db");class OrderRepository{getAll(){return db.all("SELECT * FROM orders");}create(d){db.run("INSERT INTO orders (productId,total) VALUES (?,?)",[d.productId,d.total]);return d;}}module.exports=OrderRepository;

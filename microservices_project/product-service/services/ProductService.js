@@ -1,0 +1,1 @@
+const ProductRepository=require("../repositories/ProductRepository");class ProductService{constructor(){this.repo=new ProductRepository();}getAll(){return this.repo.getAll();}getById(id){return this.repo.getById(id);}create(d){if(!d.name||!d.price)throw new Error("Invalid data");return this.repo.create(d);}}module.exports=ProductService;
