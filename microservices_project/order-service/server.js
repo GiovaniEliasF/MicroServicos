@@ -1,1 +1,1 @@
-const express=require("express");const app=express();app.use(express.json());const OrderController=require("./controllers/OrderController");app.use("/orders",OrderController);app.listen(3002,()=>console.log("Order Service running on 3002"));
+﻿const express=require("express");const cors = require("cors");const app=express();app.use(cors());app.use(express.json());const OrderController=require("./controllers/OrderController");app.use("/orders",OrderController);app.listen(3002,()=>console.log("Order Service running on 3002"));

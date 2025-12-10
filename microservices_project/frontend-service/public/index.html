@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Microsserviços</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Painel de Controle de Microsserviços</h1>
+        
+        <div class="dashboard">
+            <div class="card">
+                <h2>📦 Serviço de Produtos (Porta 3001)</h2>
+                
+                <div class="form-group">
+                    <h3>Adicionar Produto</h3>
+                    <input type="text" id="prodName" placeholder="Nome do Produto">
+                    <input type="number" id="prodPrice" placeholder="Preço" step="0.01">
+                    <button onclick="createProduct()">Criar Produto</button>
+                </div>
+
+                <h3>Lista de Produtos</h3>
+                <div class="table-container">
+                    <table id="productsTable">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Nome</th>
+                                <th>Preço</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>🛒 Serviço de Pedidos (Porta 3002)</h2>
+                
+                <div class="form-group">
+                    <h3>Criar Novo Pedido</h3>
+                    <input type="number" id="orderProdId" placeholder="ID do Produto">
+                    <button onclick="createOrder()">Comprar</button>
+                </div>
+
+                <h3>Histórico de Pedidos</h3>
+                <div class="table-container">
+                    <table id="ordersTable">
+                        <thead>
+                            <tr>
+                                <th>ID Pedido</th>
+                                <th>ID Produto</th>
+                                <th>Total Pago</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
